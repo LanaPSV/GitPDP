@@ -1,0 +1,10 @@
+test-cases
+TC-001 Registration form validation
+
+Steps:
+1. Open Registration page
+2. Leave Email empty
+3. Click Submit
+
+Expected Result:
+Validation message is displayed.
