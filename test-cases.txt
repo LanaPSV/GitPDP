@@ -8,3 +8,13 @@ Steps:
 
 Expected Result:
 Validation message is displayed.
+
+TC-002 Invalid email validation
+
+Steps:
+1. Open Registration page
+2. Enter invalid email
+3. Click Submit
+
+Expected Result:
+Email validation message is displayed.
